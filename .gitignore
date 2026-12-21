@@ -1,0 +1,13 @@
+data/*
+!data/.gitkeep
+results/
+results_thesis/
+data_thesis/
+logs/
+thesis/tables/*
+!thesis/tables/.gitkeep
+thesis/figures/*
+!thesis/figures/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
